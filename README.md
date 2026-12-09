@@ -3,12 +3,13 @@
 ## Graduanda em Análise e Desenvolvimento de Sistemas
 
 <p>
-  Gosto das diversas áreas da tecnologia, atuo como Desenvolvedora Front-End e Designer UI/UX. Estudo tecnologia desde 2022, com grande interesse em aprofundar meus conhecimentos e evoluir continuamente na área.
+  Tenho interesse em desenvolvimento Front-End, Back-End, UI/UX, Python e banco de dados. Estou sempre em busca de novos desafios, experiências e oportunidades para evoluir como desenvolvedora. 
+  Atualmente, estou participando do DiverseDev 2026, buscando aprimorar meus conhecimentos, desenvolver novas habilidades e aprender cada vez mais sobre desenvolvimento de software.
 </p>
 
 ### 🦉 Sobre mim:
 - 📚 Sempre estou a procura por diferentes cursos e livros para aprimorar os meus conhecimentos;
-- 💓 Gosto muito de desenvolver interfaces modernas que focam em UX/UI e Front End;
+- 💓 Atualmente estou cursando Desenvolvimento com IA pelo Mercado Eletrônico
 - 🌱 Busco aprender as tecnologias da atualidade.
 
 ### 🛠 Tecnologias e ferramentas:
