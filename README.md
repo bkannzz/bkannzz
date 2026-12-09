@@ -9,7 +9,7 @@
 ### 🦉 Sobre mim:
 - 📚 Sempre estou a procura por diferentes cursos e livros para aprimorar os meus conhecimentos;
 - 💓 Gosto muito de desenvolver interfaces modernas que focam em UX/UI e Front End;
-- 🙇‍♀️ Busco aprender as tecnologias da atualidade.
+- 🌱 Busco aprender as tecnologias da atualidade.
 
 ### 🛠 Tecnologias e ferramentas:
 <div style="display: incline_block">
