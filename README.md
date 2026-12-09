@@ -2,7 +2,6 @@
 
 ## Graduanda em Análise e Desenvolvimento de Sistemas
 
-<p>
   Tenho interesse em desenvolvimento Front-End, Back-End, UI/UX, Python e banco de dados. Estou sempre em busca de novos desafios, experiências e oportunidades para evoluir como desenvolvedora. 
   Atualmente, estou participando do DiverseDev 2026, buscando aprimorar meus conhecimentos, desenvolver novas habilidades e aprender cada vez mais sobre desenvolvimento de software.
 </p>
